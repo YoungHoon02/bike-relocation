@@ -1,6 +1,8 @@
 # 공공자전거 대여소 재배치
 
 출근 시간(2026-06-01 07:00~10:00, KST)에 자전거가 빠르게 빠져나가는 대여소를 찾아 재배치 점검 순서를 정하는 웹앱입니다.
+
+- GitHub 저장소: https://github.com/YoungHoon02/bike-relocation
 SYNCBOX에서 정제·집계한 `station_hourly` 결과를 Excel로 반영해 대시보드·목록·상세에 표시하고, 원본 CSV는 별도 DB에 그대로 적재해 조회합니다.
 
 | 구성 | 기술 | 주소 |
